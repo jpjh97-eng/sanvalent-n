@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>San Valentín 💕</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffe6f0;
+    margin: 0;
+    padding: 20px;
+}
+
+img{
+    max-width: 90%;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+button{
+    margin: 15px;
+    padding: 15px 30px;
+    font-size: 40px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.si{
+    background-color: #ff7aa2;
+    color: white;
+}
+
+.obvio{
+    background-color: #ffb347;
+    color: white;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>💕 Invitación Especial 💕</h1>
+
+<img id="imagen" src="invitacion.png">
+
+<br>
+
+<div id="botones">
+<button class="si" onclick="aceptar()">Sí</button>
+<button class="obvio" onclick="aceptar()">Obvio sí</button>
+</div>
+
+<script>
+
+function aceptar(){
+    document.getElementById("imagen").src = "confirmacion.png";
+    document.getElementById("botones").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
